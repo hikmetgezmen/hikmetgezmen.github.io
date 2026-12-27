@@ -3,144 +3,556 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lockalingo – Privacy Policy & Account Deletion</title>
+  <title>Lockalingo – Privacy Policy, KVKK, Terms &amp; Account Deletion</title>
+  <meta name="description" content="Lockalingo Privacy Policy, KVKK Notice, Terms of Use, Account Deletion, and Contact Information." />
   <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #1e293b;
+      --heading: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-dark: #132b66;
+      --accent-soft: #eff6ff;
+      --warn-bg: #fef3c7;
+      --warn-border: #f59e0b;
+      --warn-text: #78350f;
+      --info-bg: #eff6ff;
+      --info-border: #3b82f6;
+      --info-text: #1e3a8a;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08122e;
+        --surface: #101a36;
+        --surface-soft: #162246;
+        --text: #e2e8f0;
+        --heading: #f8fafc;
+        --muted: #94a3b8;
+        --border: #23335e;
+        --accent: #60a5fa;
+        --accent-dark: #2563eb;
+        --accent-soft: rgba(59, 130, 246, 0.16);
+        --warn-bg: rgba(245, 158, 11, 0.14);
+        --warn-border: #d97706;
+        --warn-text: #fde68a;
+        --info-bg: rgba(59, 130, 246, 0.14);
+        --info-border: #3b82f6;
+        --info-text: #bfdbfe;
+        --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
-      color: #1f2937;
-      background: #f7f6f2;
+      color: var(--text);
+      background: var(--bg);
       margin: 0;
-      padding: 24px;
+      padding: 20px 14px 48px;
     }
+
     .container {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
-      background: #ffffff;
-      padding: 32px;
-      border-radius: 16px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      background: var(--surface);
+      padding: 28px 24px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
     }
-    h1 { color: #0f172a; margin-top: 0; }
-    h2 { color: #1e293b; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; margin-top: 28px; }
-    .lang-toggle { margin-bottom: 20px; }
+
+    @media (min-width: 640px) {
+      body { padding: 28px 24px 56px; }
+      .container { padding: 36px 40px; }
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+    }
+
     .lang-toggle button {
       padding: 8px 16px;
-      margin-right: 8px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--text);
       cursor: pointer;
       font-weight: 600;
+      font-size: 0.9rem;
     }
-    .lang-toggle button.active { background: #0f172a; color: #fff; border-color: #0f172a; }
-    .hidden { display: none; }
-    .note { background: #fef3c7; padding: 12px 16px; border-radius: 8px; font-size: 0.95rem; }
-    a { color: #2563eb; }
+
+    .lang-toggle button.active {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border-color: var(--accent-dark);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      scroll-margin-top: 20px;
+      padding-top: 12px;
+    }
+
+    section + section {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 2px solid var(--border);
+    }
+
+    h1 {
+      color: var(--heading);
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+
+    h2 {
+      color: var(--heading);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin: 24px 0 12px;
+      font-size: 1.2rem;
+    }
+
+    h3 {
+      color: var(--heading);
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+    }
+
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+
+    a { color: var(--accent); }
+
+    .note {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-left: 4px solid var(--warn-border);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      margin: 14px 0;
+    }
+
+    .info {
+      background: var(--info-bg);
+      color: var(--info-text);
+      border-left: 4px solid var(--info-border);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      margin: 14px 0;
+    }
+
+    .imprint-grid {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+
+    .imprint-grid p {
+      margin: 0 0 8px;
+    }
+
+    .imprint-grid p:last-child {
+      margin-bottom: 0;
+    }
+
+    .footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Language visibility */
+    body.is-en .lang-tr { display: none; }
+    body.is-tr .lang-en { display: none; }
   </style>
 </head>
-<body>
+<body class="is-en">
   <div class="container">
-    <div class="lang-toggle">
-      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
-      <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
-    </div>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-name">Lockalingo</span>
+        <span class="brand-meta">
+          <span class="lang-en">Legal &amp; Privacy Center · Updated December 27, 2026</span>
+          <span class="lang-tr">Yasal Bilgilendirme ve Gizlilik Merkezi · Son güncelleme: 27 Aralık 2026</span>
+        </span>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button id="btn-en" class="active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-tr" type="button" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
 
-    <!-- ENGLISH -->
-    <div id="en">
-      <h1>Privacy Policy – Lockalingo</h1>
-      <p><strong>Last updated:</strong> December 26, 2026</p>
-      <p>Lockalingo ("we", "our", or "the app") is a mobile language-learning application developed as an individual project. This Privacy Policy explains how we collect, use, and protect your information when you use Lockalingo.</p>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#privacy"><span class="lang-en">Privacy Policy</span><span class="lang-tr">Gizlilik Politikası</span></a>
+      <a href="#kvkk"><span class="lang-en">KVKK Notice</span><span class="lang-tr">KVKK Aydınlatma</span></a>
+      <a href="#terms"><span class="lang-en">Terms of Use</span><span class="lang-tr">Kullanım Koşulları</span></a>
+      <a href="#deletion"><span class="lang-en">Account Deletion</span><span class="lang-tr">Hesap Silme</span></a>
+      <a href="#contact"><span class="lang-en">Contact &amp; Imprint</span><span class="lang-tr">Künye ve İletişim</span></a>
+    </nav>
 
-      <h2>1. Information We Collect</h2>
-      <ul>
-        <li><strong>Account Information:</strong> Email address, display name, username, and authentication identifiers when you sign up using email/password or Google Sign-In (managed via Supabase Auth).</li>
-        <li><strong>Learning & App Data:</strong> Vocabulary pools, study progress, alarm/focus preferences, social/friend interactions, and support requests you submit inside the app.</li>
-        <li><strong>Device & Notification Data:</strong> Push notification tokens (to deliver reminders, invites, and support replies) and basic diagnostic/device information.</li>
-        <li><strong>AI Practice Content:</strong> Prompts or text you submit to AI-powered practice features, processed to generate learning feedback.</li>
-      </ul>
+    <!-- 1. PRIVACY POLICY -->
+    <section id="privacy">
+      <div class="lang-en">
+        <h1>Privacy Policy</h1>
+        <p><strong>Last updated:</strong> December 27, 2026</p>
+        <p>Lockalingo ("we", "our", or "the app") is a mobile language-learning application developed individually by <strong>Hikmet Gezmen</strong>. This Privacy Policy explains how your personal data is collected, used, transferred, and protected when you use Lockalingo.</p>
 
-      <h2>2. Third-Party Services</h2>
-      <p>Lockalingo uses trusted third-party providers to operate:</p>
-      <ul>
-        <li><strong>Supabase:</strong> Authentication, database storage, and cloud functions.</li>
-        <li><strong>Google Sign-In:</strong> Optional account authentication.</li>
-        <li><strong>Google AdMob:</strong> Displays rewarded ads to free-tier users. In the EEA, UK, and Switzerland, AdMob uses Google's User Messaging Platform (UMP) to collect your consent before serving personalized or non-personalized ads.</li>
-        <li><strong>RevenueCat & Google Play Billing:</strong> Manages in-app subscriptions and purchase verification.</li>
-      </ul>
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li><strong>Account Information:</strong> Email address, display name, username, profile picture (if uploaded), and authentication identifiers when you sign up using email/password or Google Sign-In (managed via Supabase Auth). Passwords are never stored in plain text or logged by Lockalingo; they are processed and securely hashed by Supabase Auth.</li>
+          <li><strong>Learning &amp; App Data:</strong> Vocabulary pools, study progress, alarm/focus preferences, onboarding choices, social/friend interactions (follows, Friend Lock invites, Taboo rooms), and support requests you submit inside the app. Certain convenience data (such as favorite words, hidden posts, shuffle/filter preferences, and reinforcement review metadata) may be stored locally on your device and cleared upon account deletion.</li>
+          <li><strong>User-Generated Content &amp; Moderation:</strong> Public word pools, stories, writing entries, comments, likes, user blocks, and abuse reports submitted within the community features.</li>
+          <li><strong>Device &amp; Notification Data:</strong> Push notification tokens (to deliver reminders, invites, and support replies) and basic diagnostic/device information.</li>
+          <li><strong>AI Practice Content:</strong> Text prompts or answers you submit to AI-powered practice features, processed to generate language-learning feedback.</li>
+        </ul>
 
-      <h2>3. How We Use Your Information</h2>
-      <ul>
-        <li>Provide, maintain, and personalize your vocabulary learning experience, alarms, and focus sessions.</li>
-        <li>Sync your progress across sessions and enable social features (such as friend invites and Taboo rooms).</li>
-        <li>Send push notifications you have opted into.</li>
-        <li>Process subscriptions, reward unlocks, and support requests.</li>
-      </ul>
+        <h2>2. Third-Party Services &amp; Cross-Border Processing</h2>
+        <p>To operate Lockalingo, your data may be processed by the following service providers, whose servers may be located outside your country of residence (including outside Türkiye and the EEA):</p>
+        <ul>
+          <li><strong>Supabase:</strong> Authentication, database storage, file storage, and cloud functions.</li>
+          <li><strong>Google Sign-In:</strong> Optional account authentication.</li>
+          <li><strong>Google AdMob:</strong> Displays rewarded ads to free-tier users. In the EEA, UK, and Switzerland, AdMob uses Google's User Messaging Platform (UMP) to collect your consent before serving personalized or non-personalized ads.</li>
+          <li><strong>RevenueCat &amp; Google Play Billing:</strong> Manages in-app subscriptions, entitlements, and purchase verification. Lockalingo does not directly collect or store your payment card details.</li>
+          <li><strong>Third-Party AI Service Providers:</strong> Processes text submitted to AI practice tools (such as AI Pool Builder, Crisis Simulation, AI Taboo, and writing feedback) solely to produce responses and learning evaluations. Please avoid entering sensitive personal data into AI practice prompts.</li>
+        </ul>
 
-      <h2>4. Your Privacy Choices & GDPR</h2>
-      <p>If you are located in the European Economic Area (EEA), the UK, or Switzerland, you can manage or withdraw your advertising consent at any time via the <strong>Ad privacy choices</strong> option in the app's Account settings.</p>
+        <h2>3. How We Use Your Information &amp; Communications</h2>
+        <ul>
+          <li>Provide, maintain, and personalize your vocabulary learning experience, alarms, and focus sessions.</li>
+          <li>Sync your progress across sessions and enable community features (public pools, stories, follows, friend invites, and Taboo rooms).</li>
+          <li>Enforce community safety (moderation, blocking, and abuse reporting).</li>
+          <li>Send push notifications you have opted into and process subscriptions, reward unlocks, and support requests.</li>
+          <li><strong>Emails:</strong> Lockalingo sends transactional emails necessary for your account (such as email verification, password reset, and replies to your support requests). If promotional/marketing emails are ever introduced in the future, they will require prior opt-in consent and include an easy unsubscribe link.</li>
+        </ul>
 
-      <h2>5. Account & Data Deletion</h2>
-      <p class="note">You can request permanent deletion of your Lockalingo account and associated personal data by sending an email to <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> from your registered email address with the subject <strong>"Delete my Lockalingo account"</strong>. We will process your request promptly and remove your account data from our active systems.</p>
+        <h2>4. Data Retention &amp; Security</h2>
+        <p>We apply appropriate technical and organizational safeguards (encrypted HTTPS connections, database access controls / RLS, and hashed authentication credentials) to protect your data. We retain personal data only as long as necessary to provide the app, fulfill legal obligations, or resolve disputes. When you delete your account, active account data is deleted or anonymized as described in the Account Deletion section below.</p>
 
-      <h2>6. Children's Privacy</h2>
-      <p>Lockalingo is not intended for children under the age of 13. We do not knowingly collect personal information from children.</p>
+        <h2>5. Your Privacy Choices &amp; GDPR Rights</h2>
+        <p>If you are located in the European Economic Area (EEA), the UK, or Switzerland, you can manage or withdraw your advertising consent at any time via <strong>Account settings &rarr; Ad privacy choices</strong> inside the app. You may also request access, correction, deletion, restriction, or portability of your personal data by emailing <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a>.</p>
 
-      <h2>7. Contact Us</h2>
-      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a>.</p>
-    </div>
+        <h2>6. Children's Privacy</h2>
+        <p>Lockalingo is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us so we can promptly remove it.</p>
 
-    <!-- TURKISH -->
-    <div id="tr" class="hidden">
-      <h1>Gizlilik Politikası – Lockalingo</h1>
-      <p><strong>Son güncelleme:</strong> 26 Aralık 2026</p>
-      <p>Lockalingo ("biz" veya "uygulama"), bireysel olarak geliştirilen bir mobil dil öğrenme uygulamasıdır. Bu Gizlilik Politikası, Lockalingo'yu kullandığınızda bilgilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.</p>
+        <h2>7. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes take effect when posted on this page with an updated revision date.</p>
+      </div>
 
-      <h2>1. Toplanan Bilgiler</h2>
-      <ul>
-        <li><strong>Hesap Bilgileri:</strong> E-posta/şifre veya Google ile Giriş kullanarak kaydolduğunuzda e-posta adresi, görünen ad, kullanıcı adı ve kimlik doğrulama verileri (Supabase Auth üzerinden).</li>
-        <li><strong>Öğrenme ve Uygulama Verileri:</strong> Kelime havuzlarınız, çalışma ilerlemeniz, alarm/odak tercihleriniz, arkadaşlık/etkileşim verileriniz ve uygulama içi destek talepleriniz.</li>
-        <li><strong>Cihaz ve Bildirim Verileri:</strong> Hatırlatma, davet ve destek yanıtlarını iletmek için push bildirim belirteçleri (token) ve temel cihaz/hata verileri.</li>
-        <li><strong>AI Pratik İçerikleri:</strong> Öğrenme geri bildirimi üretmek amacıyla yapay zekâ destekli pratik özelliklerine gönderdiğiniz metinler.</li>
-      </ul>
+      <div class="lang-tr">
+        <h1>Gizlilik Politikası</h1>
+        <p><strong>Son güncelleme:</strong> 27 Aralık 2026</p>
+        <p>Lockalingo ("biz" veya "uygulama"), <strong>Hikmet Gezmen</strong> tarafından bireysel olarak geliştirilen bir mobil dil öğrenme uygulamasıdır. Bu Gizlilik Politikası, Lockalingo'yu kullandığınızda kişisel verilerinizin nasıl toplandığını, kullanıldığını, aktarıldığını ve korunduğunu açıklar.</p>
 
-      <h2>2. Üçüncü Taraf Hizmetler</h2>
-      <ul>
-        <li><strong>Supabase:</strong> Kimlik doğrulama, veritabanı depolama ve bulut fonksiyonları.</li>
-        <li><strong>Google ile Giriş:</strong> İsteğe bağlı hesap girişi.</li>
-        <li><strong>Google AdMob:</strong> Ücretsiz kullanıcılara ödüllü reklamlar sunar. AEA (EEA), Birleşik Krallık ve İsviçre'deki kullanıcılar için Google UMP ile rıza toplanır.</li>
-        <li><strong>RevenueCat ve Google Play Billing:</strong> Uygulama içi abonelik ve satın alma doğrulama işlemleri.</li>
-      </ul>
+        <h2>1. Toplanan Bilgiler</h2>
+        <ul>
+          <li><strong>Hesap Bilgileri:</strong> E-posta/şifre veya Google ile Giriş kullanarak kaydolduğunuzda e-posta adresi, görünen ad, kullanıcı adı, profil fotoğrafı (yüklerseniz) ve kimlik doğrulama verileri (Supabase Auth üzerinden). Şifreleriniz Lockalingo tarafından düz metin olarak saklanmaz veya loglanmaz; Supabase Auth altyapısında güvenli biçimde hash'lenerek işlenir.</li>
+          <li><strong>Öğrenme ve Uygulama Verileri:</strong> Kelime havuzlarınız, çalışma ilerlemeniz, alarm/odak tercihleriniz, başlangıç (onboarding) seçimleriniz, sosyal/arkadaşlık etkileşimleriniz (takip, Arkadaş Kilidi davetleri, Tabu odaları) ve destek talepleriniz. Favori kelimeler, gizlenen gönderiler, karıştırma/filtre tercihleri ve tekrar meta verileri gibi bazı veriler cihazınızda yerel olarak tutulabilir ve hesap silindiğinde temizlenir.</li>
+          <li><strong>Kullanıcı İçerikleri ve Moderasyon:</strong> Herkese açık kelime havuzları, yazılar, yazma alıştırması gönderileri, yorumlar, beğeniler, engelleme ve şikayet kayıtları.</li>
+          <li><strong>Cihaz ve Bildirim Verileri:</strong> Hatırlatma, davet ve destek yanıtlarını iletmek için push bildirim belirteçleri (token) ve temel cihaz/hata verileri.</li>
+          <li><strong>Yapay Zekâ (AI) Pratik İçerikleri:</strong> Dil öğrenme geri bildirimi üretmek amacıyla AI destekli pratik özelliklerine gönderdiğiniz metinler.</li>
+        </ul>
 
-      <h2>3. Bilgilerin Kullanımı</h2>
-      <ul>
-        <li>Kelime öğrenme deneyiminizi, alarmlarınızı ve odak oturumlarınızı sunmak ve kişiselleştirmek.</li>
-        <li>İlerlemenizi senkronize etmek ve sosyal özellikleri (arkadaş davetleri, Tabu odaları vb.) çalıştırmak.</li>
-        <li>İzin verdiğiniz push bildirimlerini göndermek.</li>
-        <li>Abonelikleri, reklam ödül kilitlerini ve destek taleplerini yönetmek.</li>
-      </ul>
+        <h2>2. Üçüncü Taraf Hizmetler ve Yurt Dışı İşleme</h2>
+        <p>Uygulamanın çalışması için verileriniz, sunucuları yurt dışında bulunabilen aşağıdaki hizmet sağlayıcılar tarafından işlenebilir:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Kimlik doğrulama, veritabanı, dosya depolama ve bulut fonksiyonları.</li>
+          <li><strong>Google ile Giriş:</strong> İsteğe bağlı hesap girişi.</li>
+          <li><strong>Google AdMob:</strong> Ücretsiz kullanıcılara ödüllü reklamlar sunar. AEA (EEA), Birleşik Krallık ve İsviçre'deki kullanıcılar için Google UMP ile rıza toplanır.</li>
+          <li><strong>RevenueCat ve Google Play Billing:</strong> Uygulama içi abonelik ve satın alma doğrulama işlemleri. Lockalingo ödeme kartı bilgilerinizi doğrudan toplamaz veya saklamaz.</li>
+          <li><strong>Üçüncü Taraf Yapay Zekâ Hizmet Sağlayıcıları:</strong> YZ Havuz Oluşturucu, Kriz Simülasyonu, YZ Tabu ve yazı değerlendirme gibi özelliklere gönderdiğiniz metinleri yalnızca yanıt ve geri bildirim üretmek amacıyla işler. Bu alanlara hassas kişisel veri girmemenizi öneririz.</li>
+        </ul>
 
-      <h2>4. Gizlilik Tercihleriniz ve GDPR</h2>
-      <p>AEA, Birleşik Krallık veya İsviçre'de bulunuyorsanız, reklam rıza tercihlerinizi uygulama içindeki <strong>Hesap ayarları &rarr; Reklam gizliliği tercihleri</strong> bölümünden istediğiniz zaman güncelleyebilir veya geri çekebilirsiniz.</p>
+        <h2>3. Bilgilerin Kullanımı ve E-posta Bildirimleri</h2>
+        <ul>
+          <li>Kelime öğrenme deneyiminizi, alarmlarınızı ve odak oturumlarınızı sunmak ve kişiselleştirmek.</li>
+          <li>İlerlemenizi senkronize etmek ve topluluk özelliklerini (herkese açık havuzlar, yazılar, takip, arkadaş davetleri, Tabu odaları) çalıştırmak.</li>
+          <li>Topluluk güvenliğini sağlamak (moderasyon, engelleme ve şikayet değerlendirmesi).</li>
+          <li>İzin verdiğiniz push bildirimlerini göndermek; abonelikleri, reklam ödül kilitlerini ve destek taleplerini yönetmek.</li>
+          <li><strong>E-postalar:</strong> Lockalingo yalnızca hesabınız için gerekli işlemsel e-postaları (e-posta doğrulama, şifre sıfırlama ve destek talebinize verilen yanıtlar) gönderir. İleride tanıtım/pazarlama e-postası gönderilmesi halinde önceden açık onayınız alınır ve kolayca abonelikten çıkma bağlantısı eklenir.</li>
+        </ul>
 
-      <h2>5. Hesap ve Veri Silme</h2>
-      <p class="note">Lockalingo hesabınızın ve ilişkili kişisel verilerinizin kalıcı olarak silinmesini talep etmek için kayıtlı e-posta adresinizden <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> adresine <strong>"Lockalingo hesabımı sil"</strong> konusuyla e-posta gönderebilirsiniz. Talebiniz en kısa sürede işleme alınarak aktif sistemlerimizden kaldırılır.</p>
+        <h2>4. Veri Saklama Süresi ve Güvenlik</h2>
+        <p>Kişisel verilerinizin güvenliği için şifreli bağlantı (HTTPS), veritabanı erişim kontrolleri (RLS) ve güvenli şifre hash'leme dahil uygun teknik ve idari tedbirler uygulanır. Verileriniz yalnızca hizmetin sunulması, yasal yükümlülüklerin yerine getirilmesi ve uyuşmazlıkların çözümü için gerekli süre boyunca saklanır.</p>
 
-      <h2>6. Çocukların Gizliliği</h2>
-      <p>Lockalingo 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
+        <h2>5. Gizlilik Tercihleriniz ve GDPR</h2>
+        <p>AEA, Birleşik Krallık veya İsviçre'de bulunuyorsanız, reklam rıza tercihlerinizi uygulama içindeki <strong>Hesap ayarları &rarr; Reklam gizliliği tercihleri</strong> bölümünden istediğiniz zaman güncelleyebilir veya geri çekebilirsiniz. Erişim, düzeltme, silme ve veri taşınabilirliği talepleriniz için <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
 
-      <h2>7. İletişim</h2>
-      <p>Sorularınız için <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
-    </div>
+        <h2>6. Çocukların Gizliliği</h2>
+        <p>Lockalingo 13 yaşın altındaki çocuklara yönelik değildir ve bilerek 13 yaş altı çocuklardan kişisel veri toplamaz.</p>
+
+        <h2>7. Politika Güncellemeleri</h2>
+        <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler bu sayfada yeni güncelleme tarihiyle yayımlandığı anda yürürlüğe girer.</p>
+      </div>
+    </section>
+
+    <!-- 2. KVKK NOTICE -->
+    <section id="kvkk">
+      <div class="lang-en">
+        <h1>KVKK Information Notice (Türkiye – Law No. 6698)</h1>
+        <p>For users located in Türkiye, Lockalingo processes personal data in compliance with the Turkish Personal Data Protection Law No. 6698 (<strong>KVKK</strong>). The data controller is <strong>Hikmet Gezmen</strong> (<a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a>).</p>
+        <p>Under Article 11 of KVKK, you have the right to learn whether your personal data is processed, request information about processing, know third parties in Türkiye or abroad to whom data is transferred (including cloud hosting, authentication, advertising, billing, and AI providers), request correction of incomplete/inaccurate data, and request deletion or destruction of your personal data under Article 7.</p>
+        <p>Switch to <strong>Türkçe</strong> above to read the full Turkish KVKK Article 10 Aydınlatma Metni.</p>
+      </div>
+
+      <div class="lang-tr">
+        <h1>KVKK Aydınlatma Metni (6698 Sayılı Kanun)</h1>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("<strong>KVKK</strong>") kapsamında, Lockalingo uygulamasında işlenen kişisel verilerinize ilişkin veri sorumlusu olarak sizleri bilgilendiririz.</p>
+
+        <h3>Veri Sorumlusu</h3>
+        <p><strong>Hikmet Gezmen</strong> (Lockalingo – Bireysel Geliştirici, Türkiye)<br />
+        <strong>E-posta:</strong> <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a></p>
+
+        <h3>İşlenen Kişisel Veriler ve İşleme Amaçları</h3>
+        <ul>
+          <li><strong>Kimlik ve İletişim Verileri</strong> (görünen ad, kullanıcı adı, e-posta, profil fotoğrafı): Üyelik oluşturulması, kimlik doğrulama, hesap güvenliği ve destek iletişimi.</li>
+          <li><strong>Kullanıcı İşlem ve İçerik Verileri</strong> (kelime havuzları, öğrenme ilerlemesi, yazılar, yorumlar, beğeniler, şikayet/engelleme kayıtları, AI pratik metinleri): Eğitim hizmetinin sunulması, ilerlemenin senkronize edilmesi, AI geri bildirimi üretilmesi ve topluluk güvenliğinin sağlanması.</li>
+          <li><strong>Cihaz, Bildirim ve İşlem Güvenliği Verileri</strong> (push bildirim belirteci, temel cihaz/hata kayıtları, abonelik doğrulama durumu): Bildirim iletimi, performans/hata takibi, abonelik ve ödül kilitlerinin yönetilmesi.</li>
+        </ul>
+
+        <h3>Toplama Yöntemi ve Hukuki Sebepler (KVKK m.5)</h3>
+        <p>Kişisel verileriniz; mobil uygulama formları, Google ile Giriş, cihaz/uygulama içi etkileşimler, AI pratik alanları ve destek talepleri aracılığıyla otomatik veya kısmen otomatik yöntemlerle toplanır. Verileriniz; <em>bir sözleşmenin kurulması veya ifası</em> (m.5/2-c), <em>veri sorumlusunun hukuki yükümlülüğünü yerine getirmesi</em> (m.5/2-ç), <em>bir hakkın tesisi, kullanılması veya korunması</em> (m.5/2-e) ve temel hak ve özgürlüklerinize zarar vermemek kaydıyla <em>meşru menfaat</em> (m.5/2-f) hukuki sebeplerine dayanılarak; kişiselleştirilmiş reklam veya benzeri açık rıza gerektiren hallerde ise <em>açık rızanıza</em> (m.5/1) dayanılarak işlenir.</p>
+
+        <h3>Yurt İçi ve Yurt Dışı Aktarım (KVKK m.8 ve m.9)</h3>
+        <p>Yukarıda belirtilen amaçların yerine getirilebilmesi için verileriniz, sunucuları ağırlıklı olarak yurt dışında bulunan <strong>Supabase</strong> (veritabanı, kimlik doğrulama, depolama, bulut fonksiyonları), <strong>Google</strong> (Google ile Giriş, push bildirim altyapısı, Google AdMob / Google Play Billing), <strong>RevenueCat</strong> (abonelik yönetimi) ve <strong>üçüncü taraf yapay zekâ hizmet sağlayıcıları</strong>na KVKK m.9 kapsamındaki mevzuata uygun aktarım mekanizmaları ve güvenlik tedbirleri çerçevesinde aktarılabilmektedir. Ayrıca yasal zorunluluk halinde yetkili kamu kurum ve kuruluşlarıyla paylaşılabilir.</p>
+
+        <h3>KVKK m.11 Kapsamındaki Haklarınız ve Başvuru</h3>
+        <p>KVKK'nın 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK m.7 kapsamında silinmesini veya yok edilmesini isteme, yapılan işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi nedeniyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme haklarına sahipsiniz.</p>
+        <p>Başvurularınızı kayıtlı e-posta adresinizden <strong>"KVKK Başvurusu"</strong> konusuyla <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> adresine iletebilirsiniz. Talepleriniz niteliğine göre en kısa sürede ve en geç <strong>30 gün</strong> içinde sonuçlandırılır.</p>
+      </div>
+    </section>
+
+    <!-- 3. TERMS OF USE -->
+    <section id="terms">
+      <div class="lang-en">
+        <h1>Terms of Use</h1>
+        <p><strong>Last updated:</strong> December 27, 2026</p>
+        <p>By downloading, creating an account in, or using Lockalingo, you agree to these Terms of Use.</p>
+
+        <h2>1. Eligibility &amp; Accounts</h2>
+        <ul>
+          <li>You must be at least <strong>13 years old</strong> to use Lockalingo.</li>
+          <li>You are responsible for keeping your login credentials secure and for activity carried out under your account.</li>
+        </ul>
+
+        <h2>2. Subscriptions, Auto-Renewal &amp; Cancellation</h2>
+        <div class="info">
+          <strong>Important Billing Terms:</strong> Lockalingo Premium subscriptions purchased through Google Play are billed to your Google account according to the selected billing period (e.g., monthly or annual) shown prior to purchase. <strong>Subscriptions automatically renew unless canceled before the end of the current billing period.</strong>
+        </div>
+        <ul>
+          <li>You can manage or cancel your subscription at any time in <strong>Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.</li>
+          <li>If a free trial is offered and you do not cancel before the trial ends, the subscription converts to a paid plan and renews automatically.</li>
+          <li>Payments and refund requests are handled directly by Google Play under Google Play's refund policies.</li>
+          <li><strong>Deleting your Lockalingo account does not automatically cancel an active Google Play subscription.</strong> Please cancel it separately in Google Play.</li>
+        </ul>
+
+        <h2>3. Free Tier &amp; Rewarded Ads</h2>
+        <p>Free users may unlock selected features or time-limited access by voluntarily watching rewarded advertisements served via Google AdMob. Availability of ads and unlocked durations may change over time.</p>
+
+        <h2>4. AI-Generated Content Disclaimer</h2>
+        <p>Lockalingo includes AI-powered practice tools (such as word lists, roleplay simulations, games, and writing feedback). AI responses are generated automatically for educational practice and may occasionally contain errors or inaccuracies. Do not rely on AI output as legal, medical, financial, or professional advice.</p>
+
+        <h2>5. Community Rules &amp; User-Generated Content</h2>
+        <ul>
+          <li>When sharing public word pools, stories, writing entries, or comments, you grant Lockalingo a non-exclusive license to display and distribute that content within the app.</li>
+          <li>You must not post hate speech, harassment, sexually explicit content, threats, spam, misleading/fraudulent claims, illegal content, or material infringing third-party rights.</li>
+          <li>Users can hide posts, block other users, and report objectionable content directly in the app. We may remove content or suspend/terminate accounts that violate these rules.</li>
+        </ul>
+
+        <h2>6. Intellectual Property &amp; Liability</h2>
+        <p>The Lockalingo name, design, software, and original learning assets belong to the developer. The app is provided "as is" without warranties of uninterrupted availability, to the maximum extent permitted by applicable law.</p>
+      </div>
+
+      <div class="lang-tr">
+        <h1>Kullanım Koşulları</h1>
+        <p><strong>Son güncelleme:</strong> 27 Aralık 2026</p>
+        <p>Lockalingo uygulamasını indirerek, hesap oluşturarak veya kullanarak bu Kullanım Koşullarını kabul etmiş sayılırsınız.</p>
+
+        <h2>1. Uygunluk ve Hesap Güvenliği</h2>
+        <ul>
+          <li>Lockalingo'yu kullanmak için en az <strong>13 yaşında</strong> olmanız gerekir.</li>
+          <li>Giriş bilgilerinizin gizliliğinden ve hesabınız üzerinden gerçekleştirilen işlemlerden siz sorumlusunuz.</li>
+        </ul>
+
+        <h2>2. Abonelikler, Otomatik Yenileme ve İptal</h2>
+        <div class="info">
+          <strong>Önemli Ödeme Şartı:</strong> Google Play üzerinden satın alınan Lockalingo Premium abonelikleri, satın alma öncesinde gösterilen döneme (ör. aylık veya yıllık) göre Google hesabınızdan tahsil edilir. <strong>Abonelikler, mevcut dönem sona ermeden iptal edilmediği sürece otomatik olarak yenilenir.</strong>
+        </div>
+        <ul>
+          <li>Aboneliğinizi istediğiniz zaman <strong>Google Play &rarr; Ödemeler ve abonelikler &rarr; Abonelikler</strong> menüsünden yönetebilir veya iptal edebilirsiniz.</li>
+          <li>Ücretsiz deneme sunulması halinde, deneme süresi bitmeden iptal edilmezse abonelik ücretli plana geçer ve otomatik yenilenir.</li>
+          <li>Ödeme tahsilatı ve iade talepleri Google Play politikaları kapsamında doğrudan Google Play tarafından yürütülür.</li>
+          <li><strong>Lockalingo hesabınızı silmeniz, aktif bir Google Play aboneliğini otomatik olarak iptal etmez.</strong> Aboneliğinizi Google Play üzerinden ayrıca iptal etmeniz gerekir.</li>
+        </ul>
+
+        <h2>3. Ücretsiz Kullanım ve Ödüllü Reklamlar</h2>
+        <p>Ücretsiz kullanıcılar, Google AdMob üzerinden sunulan ödüllü reklamları isteğe bağlı olarak izleyerek belirli özelliklerin kilidini geçici süreyle açabilir. Reklam erişilebilirliği ve ödül süreleri güncellenebilir.</p>
+
+        <h2>4. Yapay Zekâ İçerikleri Hakkında Bilgilendirme</h2>
+        <p>Lockalingo içindeki yapay zekâ destekli pratik araçları (kelime listeleri, kriz simülasyonu, AI Tabu, yazı geri bildirimleri vb.) yalnızca dil öğrenme pratiği amacıyla üretilir ve zaman zaman hata veya eksiklik içerebilir. Yapay zekâ yanıtları hukuki, tıbbi, mali veya profesyonel tavsiye niteliği taşımaz.</p>
+
+        <h2>5. Topluluk Kuralları ve Kullanıcı İçerikleri</h2>
+        <ul>
+          <li>Herkese açık havuz, yazı, yazma çalışması veya yorum paylaştığınızda, bu içeriğin uygulama içinde gösterilmesi ve kullanılması için Lockalingo'ya münhasır olmayan bir kullanım hakkı tanımış olursunuz.</li>
+          <li>Nefret söylemi, taciz, tehdit, müstehcenlik, spam, yanıltıcı/dolandırıcı içerik, yasa dışı paylaşım veya üçüncü kişi haklarını ihlal eden içerikler yasaktır.</li>
+          <li>Kullanıcılar uygulama içinden içerik gizleyebilir, diğer kullanıcıları engelleyebilir ve uygunsuz içerikleri şikayet edebilir. Bu kuralları ihlal eden içerikler kaldırılabilir ve ilgili hesaplar askıya alınabilir veya kapatılabilir.</li>
+        </ul>
+
+        <h2>6. Fikri Mülkiyet ve Sorumluluk Sınırı</h2>
+        <p>Lockalingo adı, arayüz tasarımı, yazılımı ve özgün içerikleri geliştiriciye aittir. Uygulama, yürürlükteki mevzuatın izin verdiği azami ölçüde "olduğu gibi" sunulur; kesintisiz veya hatasız çalışacağına dair açık garanti verilmez.</p>
+      </div>
+    </section>
+
+    <!-- 4. ACCOUNT DELETION -->
+    <section id="deletion">
+      <div class="lang-en">
+        <h1>Account &amp; Data Deletion</h1>
+        <p>You can permanently delete your Lockalingo account and associated personal data in two ways:</p>
+        <ul>
+          <li><strong>In the app:</strong> Open Lockalingo &rarr; <strong>Profile &rarr; Settings &rarr; Account &rarr; Delete Account</strong> and confirm deletion.</li>
+          <li><strong>By email:</strong> Send an email from your registered email address to <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> with the subject <strong>"Delete my Lockalingo account"</strong>. We will verify ownership and process your request promptly.</li>
+        </ul>
+        <div class="note">
+          <strong>What happens when you delete your account:</strong> Your profile, vocabulary pools, progress, uploaded avatar, personal settings, and device-local preferences are removed from active systems. Limited records required by law or payment compliance (such as Google Play purchase receipts or anonymized security/moderation logs) may be retained as required. <strong>Deleting your account does not cancel an active Google Play subscription</strong>—please cancel it in Google Play &rarr; Subscriptions.
+        </div>
+      </div>
+
+      <div class="lang-tr">
+        <h1>Hesap ve Veri Silme</h1>
+        <p>Lockalingo hesabınızı ve ilişkili kişisel verilerinizi iki farklı yolla kalıcı olarak silebilirsiniz:</p>
+        <ul>
+          <li><strong>Uygulama içinden:</strong> Lockalingo &rarr; <strong>Profil &rarr; Ayarlar &rarr; Hesap &rarr; Hesabı Sil</strong> yolunu izleyip onaylayın.</li>
+          <li><strong>E-posta ile:</strong> Kayıtlı e-posta adresinizden <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a> adresine <strong>"Lockalingo hesabımı sil"</strong> konusuyla e-posta gönderin. Kimlik doğrulamasının ardından talebiniz en kısa sürede işleme alınır.</li>
+        </ul>
+        <div class="note">
+          <strong>Hesap silindiğinde ne olur?</strong> Profiliniz, kelime havuzlarınız, çalışma ilerlemeniz, yüklediğiniz profil fotoğrafı ve cihaz içi tercihleriniz aktif sistemlerden kaldırılır. Yasal zorunluluk veya ödeme güvenliği nedeniyle saklanması gereken sınırlı kayıtlar (ör. Google Play satın alma kayıtları veya anonimleştirilmiş güvenlik/moderasyon kayıtları) mevzuat süresince tutulabilir. <strong>Hesabınızı silmek aktif Google Play aboneliğinizi iptal etmez;</strong> aboneliğinizi Google Play &rarr; Abonelikler bölümünden ayrıca iptal etmeniz gerekir.
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT & IMPRINT -->
+    <section id="contact">
+      <div class="lang-en">
+        <h1>Contact &amp; Imprint</h1>
+        <div class="imprint-grid">
+          <p><strong>Application:</strong> Lockalingo (Android package: <code>com.lockalingo.app</code>)</p>
+          <p><strong>Developer &amp; Data Controller:</strong> Hikmet Gezmen (Individual Developer, Türkiye)</p>
+          <p><strong>Support, Privacy &amp; Legal Email:</strong> <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a></p>
+          <p><strong>Website:</strong> <a href="https://hikmetgezmen.github.io/">https://hikmetgezmen.github.io/</a></p>
+        </div>
+      </div>
+
+      <div class="lang-tr">
+        <h1>Künye ve İletişim</h1>
+        <div class="imprint-grid">
+          <p><strong>Uygulama:</strong> Lockalingo (Android paket adı: <code>com.lockalingo.app</code>)</p>
+          <p><strong>Geliştirici ve Veri Sorumlusu:</strong> Hikmet Gezmen (Bireysel Geliştirici, Türkiye)</p>
+          <p><strong>Destek, Gizlilik, KVKK ve İletişim E-postası:</strong> <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a></p>
+          <p><strong>Web Sitesi:</strong> <a href="https://hikmetgezmen.github.io/">https://hikmetgezmen.github.io/</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 Lockalingo · Hikmet Gezmen · <a href="mailto:lockalingo@gmail.com">lockalingo@gmail.com</a>
+    </footer>
   </div>
 
   <script>
     function setLang(lang) {
-      document.getElementById('en').classList.toggle('hidden', lang !== 'en');
-      document.getElementById('tr').classList.toggle('hidden', lang !== 'tr');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      var isTr = lang === 'tr';
+      document.body.classList.toggle('is-tr', isTr);
+      document.body.classList.toggle('is-en', !isTr);
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
     }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var langParam = params.get('lang');
+      var hash = window.location.hash;
+      if (langParam === 'tr' || hash === '#kvkk') {
+        setLang('tr');
+      } else if (langParam === 'en') {
+        setLang('en');
+      }
+      if (hash) {
+        var target = document.getElementById(hash.slice(1));
+        if (target) {
+          setTimeout(function () { target.scrollIntoView(); }, 0);
+        }
+      }
+    })();
   </script>
 </body>
 </html>
